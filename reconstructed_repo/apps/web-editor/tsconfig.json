@@ -1,0 +1,22 @@
+{
+  "extends": "../../.tsconfig/node.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "paths": {
+      "@triplex/editor": ["../../packages/@triplex/editor/src"],
+      "@triplex/editor/*": ["../../packages/@triplex/editor/src/*"],
+      "@triplex/lib": ["../../packages/lib/src"],
+      "@triplex/lib/*": ["../../packages/lib/src/*"],
+      "@triplex/ux": ["../../packages/ux/src"],
+      "@triplex/ux/*": ["../../packages/ux/src/*"],
+      "@triplex/bridge": ["../../packages/bridge/src"],
+      "@triplex/bridge/*": ["../../packages/bridge/src/*"],
+      "@triplex/websocks-client": ["../../packages/websocks-client/src"],
+      "@triplex/websocks-client/*": ["../../packages/websocks-client/src/*"]
+    }
+  },
+  "include": ["src/client"]
+}

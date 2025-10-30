@@ -1,0 +1,22 @@
+{
+  "*": {
+    "theme": {
+      "layout": "full",
+      "pagination": false,
+      "feedback": true
+    }
+  },
+  "triplex-moves-to-pmndrs": "",
+  "2025-june-update": "",
+  "triplex-for-vscode": "",
+  "v0.64.0-shared-buffer-array-canvas-frame": "",
+  "v0.63.0-new-year-new-features": "",
+  "v0.62.0-the-one-with-linux": "",
+  "v0.61.0-drag-n-drop-file-tabs": "",
+  "v0.60.0-element-actions": "",
+  "v0.59.0-backend-stability": "",
+  "threejs-halloween-challenge": "",
+  "v0.58.0-provider-component-ui": "",
+  "v0.57.0-edit-children-elements": "",
+  "v0.56.0-live-editing-props": ""
+}

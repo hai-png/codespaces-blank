@@ -1,0 +1,49 @@
+{
+  "name": "@triplex/lib",
+  "version": "0.69.18",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "author": {
+    "name": "Triplex",
+    "email": "support@triplex.dev",
+    "url": "https://x.com/trytriplex"
+  },
+  "type": "module",
+  "exports": {
+    ".": { "types": "./src/index.ts", "default": "./src/index.ts" },
+    "./fg": { "types": "./src/fg.tsx", "default": "./src/fg.tsx" },
+    "./loader": { "types": "./src/loader.tsx", "default": "./src/loader.tsx" },
+    "./log": { "types": "./src/log.ts", "default": "./src/log.ts" },
+    "./node": { "types": "./src/node.ts", "default": "./src/node.ts" },
+    "./path": { "types": "./src/path.ts", "default": "./src/path.ts" },
+    "./templates": { "types": "./src/templates.ts", "default": "./src/templates.ts" },
+    "./themes/*.css": "./themes/*.css",
+    "./types": { "types": "./src/types.ts", "default": "./src/types.ts" },
+    "./use-revivables": { "types": "./src/use-revivables.ts", "default": "./src/use-revivables.ts" },
+    "./package.json": "./package.json"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "files": [ "dist", "themes" ],
+  "scripts": { "build": "swc ./src -d ./dist", "typedef": "tsc" },
+  "dependencies": { "@statsig/js-client": "^3.17.2", "@statsig/js-local-overrides": "^3.17.2" },
+  "devDependencies": { "@swc/cli": "^0.1.59", "@swc/core": "^1.6.5", "@types/react": "^19.1.6", "typescript": "^5.8.3", "vite": "^6.3.5" },
+  "peerDependencies": { "react": ">=18.0.0" },
+  "publishConfig": {
+    "exports": {
+      ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "./fg": { "types": "./dist/fg.d.ts", "default": "./dist/fg.js" },
+      "./loader": { "types": "./dist/loader.d.ts", "default": "./dist/loader.js" },
+      "./log": { "types": "./dist/log.d.ts", "default": "./dist/log.js" },
+      "./node": { "types": "./dist/node.d.ts", "default": "./dist/node.js" },
+      "./path": { "types": "./dist/path.d.ts", "default": "./dist/path.js" },
+      "./templates": { "types": "./dist/templates.d.ts", "default": "./dist/templates.js" },
+      "./themes/*.css": "./themes/*.css",
+      "./types": { "types": "./dist/types.d.ts", "default": "./dist/types.js" },
+      "./use-revivables": { "types": "./dist/use-revivables.d.ts", "default": "./dist/use-revivables.js" },
+      "./package.json": "./package.json"
+    },
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts"
+  }
+}

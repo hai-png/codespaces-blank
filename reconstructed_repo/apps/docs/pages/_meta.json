@@ -1,0 +1,66 @@
+{
+  "*": {
+    "type": "page",
+    "theme": {
+      "pagination": false,
+      "breadcrumb": false
+    }
+  },
+  "index": {
+    "display": "hidden",
+    "title": "Home",
+    "theme": {
+      "layout": "raw"
+    }
+  },
+  "download": {
+    "title": "Download",
+    "display": "hidden",
+    "theme": {
+      "layout": "raw"
+    }
+  },
+  "docs": {
+    "title": "Docs"
+  },
+  "blog": {
+    "title": "Blog",
+    "href": "/blog"
+  },
+  "resources": {
+    "title": "Resources",
+    "href": "/resources"
+  },
+  "github": {
+    "title": "Visit GitHub",
+    "href": "https://github.com/pmndrs/triplex",
+    "type": "hidden",
+    "newWindow": true
+  },
+  "bugs": {
+    "title": "Raise an issue",
+    "href": "https://github.com/pmndrs/triplex/issues/new",
+    "type": "hidden"
+  },
+  "discord": {
+    "title": "Visit Discord",
+    "href": "https://discord.gg/SUHCwfEk",
+    "type": "hidden"
+  },
+  "youtube": {
+    "title": "Visit Youtube",
+    "href": "https://youtube.com/@trytriplex",
+    "type": "hidden"
+  },
+  "twitter": {
+    "title": "Visit X (formerly Twitter)",
+    "href": "https://twitter.com/trytriplex",
+    "type": "hidden"
+  },
+  "legal": {
+    "type": "hidden"
+  },
+  "product": {
+    "type": "hidden"
+  }
+}

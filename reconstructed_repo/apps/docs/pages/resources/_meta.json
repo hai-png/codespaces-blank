@@ -1,0 +1,9 @@
+{
+  "*": {
+    "theme": {
+      "layout": "full",
+      "pagination": false,
+      "feedback": true
+    }
+  }
+}

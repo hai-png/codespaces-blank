@@ -1,0 +1,58 @@
+{
+  "name": "@triplex/websocks-client",
+  "version": "0.0.9",
+  "description": "An end-to-end typed websocket API router and React client.",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": {
+    "name": "Triplex",
+    "email": "support@triplex.dev",
+    "url": "https://x.com/trytriplex"
+  },
+  "type": "module",
+  "exports": {
+    "./events": {
+      "types": "./src/events.ts",
+      "default": "./src/events.ts"
+    },
+    "./react": {
+      "types": "./src/react.ts",
+      "default": "./src/react.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "swc ./src -d ./dist",
+    "typedef": "tsc"
+  },
+  "devDependencies": {
+    "@swc/cli": "^0.1.59",
+    "@swc/core": "^1.6.5",
+    "@types/react": "^19.1.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-error-boundary": "^3.1.4",
+    "typescript": "^5.8.3"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "optionalDependencies": {
+    "ws": "^8.12.0"
+  },
+  "publishConfig": {
+    "exports": {
+      "./events": {
+        "types": "./dist/events.d.ts",
+        "default": "./dist/events.js"
+      },
+      "./react": {
+        "types": "./dist/react.d.ts",
+        "default": "./dist/react.js"
+      },
+      "./package.json": "./package.json"
+    }
+  }
+}

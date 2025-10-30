@@ -1,0 +1,53 @@
+---
+description: Prop tags change the behavior of input controls.
+---
+
+## `@group`
+
+All props with the same group name will be displayed together in the UI.
+
+```tsx {2}
+interface Props {
+  /** @group Accessibility */
+  label: number;
+}
+```
+
+## `@step`
+
+Changes the step amount when using the number increment/decrement buttons.
+
+```tsx {2}
+interface Props {
+  /** @step 1 */
+  value: number;
+}
+```
+
+Supported on prop types: `number`.
+
+## `@min`
+
+Sets the minimum value for the number control.
+
+```tsx {2}
+interface Props {
+  /** @min -3 */
+  value: number;
+}
+```
+
+Supported on prop types: `number`.
+
+## `@max`
+
+Sets the maximum value for the number control.
+
+```tsx {2}
+interface Props {
+  /** @max 3 */
+  value: number;
+}
+```
+
+Supported on prop types: `number`.

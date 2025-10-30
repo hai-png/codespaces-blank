@@ -1,0 +1,132 @@
+react-dom_client.js?v=cb8e8270:17987 Download the React DevTools for a better development experience: https://react.dev/link/react-devtools
+fg.tsx:53   WARN  [Statsig] Failed to flush events.
+(anonymous) @ @sentry_react.js?v=cb8e8270:6553
+warn @ chunk-NUBK5KTH.js?v=cb8e8270:39
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:900
+fulfilled @ chunk-NUBK5KTH.js?v=cb8e8270:697
+Promise.then
+step @ chunk-NUBK5KTH.js?v=cb8e8270:710
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:712
+__awaiter @ chunk-NUBK5KTH.js?v=cb8e8270:694
+_sendEvents @ chunk-NUBK5KTH.js?v=cb8e8270:880
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:962
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:712
+__awaiter @ chunk-NUBK5KTH.js?v=cb8e8270:694
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:951
+_retryFailedLogs @ chunk-NUBK5KTH.js?v=cb8e8270:966
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+start @ chunk-NUBK5KTH.js?v=cb8e8270:807
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:718
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:509
+__awaiter @ @statsig_js-client.js?v=cb8e8270:491
+_initializeAsyncImpl @ @statsig_js-client.js?v=cb8e8270:714
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:592
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:509
+__awaiter @ @statsig_js-client.js?v=cb8e8270:491
+initializeAsync @ @statsig_js-client.js?v=cb8e8270:588
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+initFeatureGates @ fg.tsx:53
+bootstrap @ main.tsx:37
+(anonymous) @ main.tsx:64
+fg.tsx:53   WARN  [Statsig] Failed to flush events.
+(anonymous) @ @sentry_react.js?v=cb8e8270:6553
+warn @ chunk-NUBK5KTH.js?v=cb8e8270:39
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:900
+fulfilled @ chunk-NUBK5KTH.js?v=cb8e8270:697
+Promise.then
+step @ chunk-NUBK5KTH.js?v=cb8e8270:710
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:712
+__awaiter @ chunk-NUBK5KTH.js?v=cb8e8270:694
+_sendEvents @ chunk-NUBK5KTH.js?v=cb8e8270:880
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:828
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:712
+__awaiter @ chunk-NUBK5KTH.js?v=cb8e8270:694
+flush @ chunk-NUBK5KTH.js?v=cb8e8270:821
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_safeFlushAndForget @ chunk-NUBK5KTH.js?v=cb8e8270:741
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:843
+sentryWrapped @ @sentry_react.js?v=cb8e8270:8074
+setTimeout
+(anonymous) @ @sentry_react.js?v=cb8e8270:10519
+_quickFlushIfNeeded @ chunk-NUBK5KTH.js?v=cb8e8270:843
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+enqueue @ chunk-NUBK5KTH.js?v=cb8e8270:778
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_enqueueDiagnosticsEvent @ chunk-NUBK5KTH.js?v=cb8e8270:171
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:659
+fulfilled @ @statsig_js-client.js?v=cb8e8270:494
+Promise.then
+step @ @statsig_js-client.js?v=cb8e8270:507
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:509
+__awaiter @ @statsig_js-client.js?v=cb8e8270:491
+updateUserAsync @ @statsig_js-client.js?v=cb8e8270:634
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:719
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:509
+__awaiter @ @statsig_js-client.js?v=cb8e8270:491
+_initializeAsyncImpl @ @statsig_js-client.js?v=cb8e8270:714
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:592
+(anonymous) @ @statsig_js-client.js?v=cb8e8270:509
+__awaiter @ @statsig_js-client.js?v=cb8e8270:491
+initializeAsync @ @statsig_js-client.js?v=cb8e8270:588
+(anonymous) @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+_capture @ chunk-NUBK5KTH.js?v=cb8e8270:1552
+obj.<computed> @ chunk-NUBK5KTH.js?v=cb8e8270:1528
+initFeatureGates @ fg.tsx:53
+bootstrap @ main.tsx:37
+(anonymous) @ main.tsx:64
+(index):1 Unchecked runtime.lastError: The message port closed before a response was received.
+EnsureDependencies.tsx:26  GET http://localhost:3151/healthcheck net::ERR_CONNECTION_REFUSED
+(anonymous) @ @sentry_react.js?v=cb8e8270:7861
+checkDependencies @ EnsureDependencies.tsx:26
+(anonymous) @ EnsureDependencies.tsx:42
+react-stack-bottom-frame @ react-dom_client.js?v=cb8e8270:17478
+runWithFiberInDEV @ react-dom_client.js?v=cb8e8270:1485
+commitHookEffectListMount @ react-dom_client.js?v=cb8e8270:8460
+commitHookPassiveMountEffects @ react-dom_client.js?v=cb8e8270:8518
+commitPassiveMountOnFiber @ react-dom_client.js?v=cb8e8270:9887
+recursivelyTraversePassiveMountEffects @ react-dom_client.js?v=cb8e8270:9868
+commitPassiveMountOnFiber @ react-dom_client.js?v=cb8e8270:9890
+recursivelyTraversePassiveMountEffects @ react-dom_client.js?v=cb8e8270:9868
+commitPassiveMountOnFiber @ react-dom_client.js?v=cb8e8270:9984
+recursivelyTraversePassiveMountEffects @ react-dom_client.js?v=cb8e8270:9868
+commitPassiveMountOnFiber @ react-dom_client.js?v=cb8e8270:9881
+recursivelyTraversePassiveMountEffects @ react-dom_client.js?v=cb8e8270:9868
+commitPassiveMountOnFiber @ react-dom_client.js?v=cb8e8270:9899
+flushPassiveEffects @ react-dom_client.js?v=cb8e8270:11302
+(anonymous) @ react-dom_client.js?v=cb8e8270:11060
+performWorkUntilDeadline @ react-dom_client.js?v=cb8e8270:36
+<EnsureDependencies>
+exports.jsxDEV @ react_jsx-dev-runtime.js?v=cb8e8270:250
+bootstrap @ main.tsx:54
+await in bootstrap
+(anonymous) @ main.tsx:64
+Server Error
+Cannot connect to Triplex servers. Make sure they are running.

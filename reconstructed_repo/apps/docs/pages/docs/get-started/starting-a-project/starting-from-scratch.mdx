@@ -1,0 +1,51 @@
+---
+title: Starting From Scratch
+description: With nothing but an empty folder learn how to start building with Triplex.
+---
+
+This guide walks you through the minimum amount of steps to open a 3D component inside Triplex.
+
+## Install a JavaScript Runtime
+
+If you haven't already make sure to install a JavaScript runtime and initialize a new project.
+
+- [Node.js](https://nodejs.org/en) + `npm init`
+- [Deno](https://deno.com) + `deno init`
+- [Bun](https://bun.com) + `bun init`
+
+Then follow the prompts.
+
+## Install Dependencies
+
+Installs the required packages to your project.
+
+```bash filename="Terminal (npm)"
+npm i @types/react @types/react-dom @types/three @react-three/fiber react react-dom three
+```
+
+```bash filename="Terminal (deno)"
+deno i @types/react @types/react-dom @types/three @react-three/fiber react react-dom three --npm
+```
+
+```bash filename="Terminal (bun)"
+bun add @types/react @types/react-dom @types/three @react-three/fiber react react-dom three
+```
+
+## Create a Component
+
+This can be anything you want, here we create a box.
+
+```tsx filename="src/scene.tsx"
+export default function Scene() {
+  return (
+    <mesh>
+      <boxGeometry args={[1, 1, 1]} />
+      <meshStandardMaterial color="red" />
+    </mesh>
+  );
+}
+```
+
+## Open It Inside Triplex
+
+Continue building with [Triplex for VS Code](/docs/get-started/vscode#opening-components).

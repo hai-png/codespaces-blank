@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface;
+    color: hotpink;
+    border-color: hotpink;
+    outline-color: hotpink;
+    font-size: 0;
+    font-family: "Times New Roman", Times, serif;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}

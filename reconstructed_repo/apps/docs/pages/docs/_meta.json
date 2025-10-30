@@ -1,0 +1,27 @@
+{
+  "*": {
+    "theme": {
+      "feedback": true,
+      "pagination": true,
+      "breadcrumb": true,
+      "childLinks": true
+    }
+  },
+  "get-started": {
+    "title": "Get Started",
+    "theme": {
+      "childLinks": false
+    }
+  },
+  "supporting": {
+    "type": "page",
+    "title": "Supporting",
+    "display": "hidden",
+    "theme": {
+      "pagination": false
+    }
+  },
+  "building-your-scene": "",
+  "api-reference": "API Reference",
+  "community": "Community"
+}

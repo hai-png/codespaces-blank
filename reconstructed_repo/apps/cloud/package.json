@@ -1,0 +1,30 @@
+{
+  "name": "@triplex/cloud",
+  "version": "0.1.3",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev --turbopack",
+    "start": "next start",
+    "typedef": "tsc"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^1.2.14",
+    "@triplex/lib": "workspace:*",
+    "ai": "^4.3.12",
+    "next": "15.3.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "valibot": "^0.25.0"
+  },
+  "devDependencies": {
+    "@types/kill-port": "^2.0.3",
+    "@types/node": "^22.15.17",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "kill-port": "^2.0.1",
+    "tree-kill": "^1.2.2",
+    "typescript": "^5.8.3"
+  }
+}

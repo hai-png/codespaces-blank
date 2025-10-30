@@ -1,0 +1,133 @@
+---
+description: Provider components let you set up the environment of your project.
+---
+
+Components are rendered by themselves so they might be missing things to render correctly. Using provider components lets you configure the environment needed by your components.
+
+<KnowledgeCallout>
+  Provider components are a common way for configuring your environment in
+  React. If you're not familiar with them please read [Passing Data Deeply with
+  Context](https://react.dev/learn/passing-data-deeply-with-context).
+</KnowledgeCallout>
+
+## Provider Set Up
+
+There is some set up required before creating a provider component.
+
+1. If you haven't already create the config file from the root of your project.
+
+   ```bash filename="Terminal"
+   npx make-dir-cli .triplex
+   npx touch .triplex/config.json
+   npx touch .triplex/provider.tsx
+   ```
+
+1. Update your config to use the created provider module. You'll need to restart Triplex after making this change.
+
+   ```json filename=".triplex/config.json"
+   {
+     "provider": "./provider.tsx"
+   }
+   ```
+
+## Global Provider
+
+The Global Provider is rendered at the root of the component tree. This is useful for setting up global styles, themes, and data.
+
+1. Create a provider component.
+
+   ```tsx filename=".triplex/provider.tsx"
+   export function GlobalProvider({
+     children,
+   }: {
+     children?: React.ReactNode;
+   }) {
+     return children;
+   }
+   ```
+
+1. Configure the environment as needed. Here we set up a global theme using a CSS file and data attributes.
+
+   ```tsx filename=".triplex/provider.tsx"
+   import "./styles.css";
+
+   export function GlobalProvider({
+     children,
+   }: {
+     children?: React.ReactNode;
+   }) {
+     return <div data-theme="dark">{children}</div>;
+   }
+   ```
+
+## Canvas Provider
+
+The Canvas Provider is rendered inside Canvas components, either the implicit one when opening a 3D component, or the explicit ones when opening a 2D component.
+
+1. Create a provider component.
+
+   ```tsx filename=".triplex/provider.tsx"
+   export function CanvasProvider({
+     children,
+   }: {
+     children?: React.ReactNode;
+   }) {
+     return children;
+   }
+   ```
+
+1. Configure the environment as needed. Here we set up [Rapier physics](https://github.com/pmndrs/react-three-rapier).
+
+   ```tsx filename=".triplex/provider.tsx" {1,8}
+   import { Physics } from "@react-three/rapier";
+
+   export function CanvasProvider({
+     children,
+   }: {
+     children?: React.ReactNode;
+   }) {
+     return <Physics>{children}</Physics>;
+   }
+   ```
+
+1. Now components that use physics such as [RigidBody](https://github.com/pmndrs/react-three-rapier?tab=readme-ov-file#the-rigidbody-component) and [Colliders](https://github.com/pmndrs/react-three-rapier?tab=readme-ov-file#collider-components) can render without erroring.
+
+## Provider Controls
+
+Props declared on provider components are available as input controls in the scene panel. This allows you to change your environment on the fly.
+
+Taking the Rapier example above having physics be usable is great but having them run all the time... isn't. Especially when you're wanting to edit or inspect your scene!
+
+To fix this we can disable the simulation using props.
+
+1. Declare a boolean prop on the component.
+
+   ```tsx filename=".triplex/provider.tsx" {3,5}
+   export function CanvasProvider({
+     children,
+     physicsEnabled = false,
+   }: {
+     physicsEnabled: boolean;
+     children?: React.ReactNode;
+   }) {
+     return <Physics>{children}</Physics>;
+   }
+   ```
+
+2. Pass the prop to the Physics component.
+
+   ```tsx filename=".triplex/provider.tsx" /paused={!physicsEnabled}/
+   export function CanvasProvider({
+     children,
+     physicsEnabled = false,
+   }: {
+     physicsEnabled: boolean;
+     children?: React.ReactNode;
+   }) {
+     return <Physics paused={!physicsEnabled}>{children}</Physics>;
+   }
+   ```
+
+3. The prop now appears in the scene panel and can be toggled on and off.
+
+For an exhaustive list of supported props see [API Reference > Props](/docs/api-reference/props).

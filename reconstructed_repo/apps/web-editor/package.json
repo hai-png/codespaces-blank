@@ -1,0 +1,42 @@
+{
+  "name": "@triplex/web-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server/index.ts",
+    "build": "vite build && (cd src/server && swc . -d ../../dist/server)",
+    "start": "node dist/server/index.js",
+    "typedef": "tsc"
+  },
+  "dependencies": {
+    "@sentry/react": "^8.40.0",
+    "@triplex/bridge": "workspace:*",
+    "@triplex/client": "workspace:*",
+    "@triplex/editor-next": "workspace:*",
+    "@triplex/lib": "workspace:*",
+    "@triplex/renderer": "workspace:*",
+    "@triplex/server": "workspace:*",
+    "@triplex/ux": "workspace:*",
+    "@triplex/websocks-client": "workspace:*",
+    "@triplex/websocks-server": "workspace:*",
+    "express": "^4.19.2",
+    "get-port": "^7.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-error-boundary": "^4.0.13",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@swc/cli": "^0.3.12",
+    "@swc/core": "^1.6.5",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.2",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.3.1",
+    "tsx": "^4.15.6",
+    "typescript": "^5.4.5",
+    "vite": "^6.3.5"
+  }
+}

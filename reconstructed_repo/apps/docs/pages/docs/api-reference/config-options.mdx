@@ -1,0 +1,24 @@
+---
+title: config.json Options
+description: Options change the behavior of Triplex.
+---
+
+Configuration is is located in the `.triplex` folder from the root of your project and is optional.
+
+Create one by running the following commands in your terminal.
+
+```bash filename="Terminal"
+npx make-dir-cli .triplex
+npx touch .triplex/config.json
+```
+
+<KnowledgeCallout>
+To have autocomplete for configuration in your IDE make sure to declare the `"$schema"` property.
+
+```json filename=".triplex/config.json"
+{
+  "$schema": "https://triplex.dev/config.schema.json"
+}
+```
+
+</KnowledgeCallout>

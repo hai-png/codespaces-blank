@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/swcrc",
+  "minify": true,
+  "sourceMaps": false,
+  "module": {
+    "ignoreDynamic": true,
+    "type": "commonjs"
+  },
+  "jsc": {
+    "minify": {
+      "compress": true,
+      "mangle": true
+    },
+    "target": "es2022",
+    "parser": {
+      "syntax": "typescript"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "@triplex/editor-next",
+  "version": "0.0.9",
+  "private": true,
+  "description": "Your visual workspace for React / Three Fiber.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    ".": { "types": "./src/index.tsx", "default": "./src/index.tsx" },
+    "./vsce": { "types": "./src/index.tsx", "default": "./src/index.tsx" },
+    "./vsce/bridge": { "types": "./src/util/bridge.ts", "default": "./src/util/bridge.ts" },
+    "./types": { "types": "./src/types.ts" },
+    "./styles.css": "./src/styles.css",
+    "./features/app-root": { "types": "./src/features/app-root/index.tsx", "default": "./src/features/app-root/index.tsx" },
+    "./features/app-root/context": { "types": "./src/features/app-root/context.tsx", "default": "./src/features/app-root/context.tsx" },
+    "./features/authentication/provider": { "types": "./src/features/authentication/provider.tsx", "default": "./src/features/authentication/provider.tsx" },
+    "./features/invariants/ensure-authenticated": { "types": "./src/features/invariants/ensure-authenticated.tsx", "default": "./src/features/invariants/ensure-authenticated.tsx" },
+    "./features/invariants/ensure-code-validity": { "types": "./src/features/invariants/ensure-code-validity.tsx", "default": "./src/features/invariants/ensure-code-validity.tsx" },
+    "./features/invariants/ensure-dependencies": { "types": "./src/features/invariants/ensure-dependencies.tsx", "default": "./src/features/invariants/ensure-dependencies.tsx" },
+    "./hooks/ws": { "types": "./src/hooks/ws.ts", "default": "./src/hooks/ws.ts" },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "echo \"Not implemented\"",
+    "typedef": "tsc -p ./tsconfig.json"
+  },
+  "dependencies": {
+    "@atlaskit/pragmatic-drag-and-drop": "^1.2.3",
+    "@radix-ui/react-icons": "^1.3.0",
+    "@radix-ui/react-scroll-area": "^1.0.5",
+    "@sentry/react": "^8.30.0",
+    "@supabase/supabase-js": "^2.49.1",
+    "@triplex/bridge": "workspace:*",
+    "@triplex/lib": "workspace:*",
+    "@triplex/ux": "workspace:*",
+    "@triplex/websocks-client": "workspace:*",
+    "bind-event-listener": "^3.0.0",
+    "raf-schd": "^4.0.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-error-boundary": "^3.1.4",
+    "suspend-react": "^0.1.3",
+    "tiny-invariant": "^1.3.3",
+    "typescript": "^5.8.3",
+    "use-callback-ref": "^1.3.1",
+    "zustand": "^4.3.2"
+  },
+  "devDependencies": {
+    "@triplex/server": "workspace:*",
+    "@types/raf-schd": "^4.0.3",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5"
+  }
+}

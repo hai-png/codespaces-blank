@@ -1,0 +1,28 @@
+appId: dev.triplex.app
+asar: false
+copyright: Copyright © 2023 - Present Michael Dougall
+
+directories:
+  output: targets
+
+extraMetadata:
+  main: ./dist/main.js
+
+files:
+  - dist
+  - "!**/@triplex/**/src"
+
+afterPack: ./build/fix-suid-sandbox.js
+
+mac:
+  category: public.app-category.developer-tools
+  hardenedRuntime: true
+  entitlements: ./build/entitlements.mac.plist
+
+linux:
+  executableName: triplex-electron
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+  target: AppImage
+
+publish:
+  - github

@@ -1,0 +1,8 @@
+{
+  "*": {
+    "theme": {
+      "childLinks": true
+    }
+  },
+  "vscode": "Visual Studio Code"
+}

@@ -1,0 +1,8 @@
+{
+  "faq": {
+    "title": "FAQ",
+    "theme": {
+      "pagination": false
+    }
+  }
+}
